@@ -1,0 +1,34 @@
+{
+    "name": "mailset-app/php",
+    "description": "Mailset's official PHP SDK: send mail from your own domains, verify webhooks, and run every Mailset command.",
+    "type": "library",
+    "license": "proprietary",
+    "homepage": "https://mailset.app/docs/sdk",
+    "support": {
+        "docs": "https://mailset.app/docs/sdk",
+        "issues": "https://mailset.app/support"
+    },
+    "keywords": [
+        "mailset",
+        "email",
+        "smtp",
+        "transactional",
+        "webhooks",
+        "sdk"
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mailset\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

@@ -1,0 +1,3 @@
+# The package is src/, composer.json, README.md and LICENSE.
+/.gitattributes export-ignore
+/.gitignore export-ignore

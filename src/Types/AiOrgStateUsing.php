@@ -1,0 +1,19 @@
+<?php
+
+// Generated code. Don't edit.
+
+declare(strict_types=1);
+
+namespace Mailset\Types;
+
+/**
+ * What calls go to right now; null when nothing does.
+ *
+ * A field of this type holds the case, or the string itself when Mailset sends
+ * a value this version of the SDK doesn’t know yet.
+ */
+enum AiOrgStateUsing: string
+{
+    case Mailset = 'mailset';
+    case Own = 'own';
+}

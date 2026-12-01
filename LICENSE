@@ -1,0 +1,18 @@
+Mailset SDK License
+
+Copyright (c) 2026 Intenseloop. All rights reserved.
+
+You may use this software, and change it, in your own applications and
+services, including in their builds, images and bundles, to call Mailset's
+API (mailset.app). Nothing else is granted.
+
+You may not publish, sell, sublicense or redistribute this software, changed
+or not, on its own or as part of another library, SDK or package, and you may
+not use it with any service other than Mailset.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL INTENSELOOP BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+ITS USE.
+
+Questions and issues: mailset.app/support
